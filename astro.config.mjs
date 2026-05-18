@@ -7,5 +7,5 @@ import { defineConfig, fontProviders } from 'astro/config';
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://shuiherry.github.io',
-	base: '/typography',  // 添加闭合引号
+	base: '/typography',
 });

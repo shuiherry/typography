@@ -8,7 +8,7 @@ import {
   transformerVariantGroup,
 } from 'unocss'
 import presetTheme from 'unocss-preset-theme'
-import { themeConfig } from './src/.config'
+import { themeConfig } from './typography/src/.config'
 
 const { colorsDark, colorsLight, fonts } = themeConfig.appearance
 
